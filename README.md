@@ -2,9 +2,7 @@
 
 системы не все которые были на этом джасте (мухосранск рп)
 
-но по визуально выглядит 1/1 
-
-JUST RP 2026
+но визуально выглядит 1/1 
 
 карта - https://steamcommunity.com/sharedfiles/filedetails/?id=3649024826
 контент - https://steamcommunity.com/sharedfiles/filedetails/?id=3724594127
@@ -17,3 +15,6 @@ JUST RP 2026
 ![](qvzrkwn.png)
 ![](rvpsf2d.JPG)
 ![](t1szfqf.png)
+
+
+- JUST RP 2026 owned by russia106

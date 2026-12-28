@@ -1,0 +1,36 @@
+# SteamCMD / SRCDS runtime binaries & base VPKs
+server/bin/
+server/platform/
+server/srcds*
+server/steamclient.so
+server/garrysmod/bin/
+server/garrysmod/*.vpk
+server/garrysmod/sv.db
+server/garrysmod/cl.db
+server/garrysmod/console.log
+
+# Large binary content pack & maps (too large for standard Git)
+server/garrysmod/maps/*.bsp
+server/garrysmod/addons/justrp_content/materials/
+server/garrysmod/addons/justrp_content/models/
+server/garrysmod/addons/justrp_content/sound/
+server/garrysmod/addons/justrp_content/particles/
+server/garrysmod/addons/justrp_content/resource/
+
+# Logs, caches & runtime data
+server/garrysmod/logs/
+server/garrysmod/cache/
+server/garrysmod/download/
+server/garrysmod/downloads/
+server/garrysmod/data/ac_screens/
+server/garrysmod/data/ac_detections.txt
+server/garrysmod/data/online_players.txt
+server/garrysmod/data/pmysql_log.txt
+server/garrysmod/data/banned_ips.txt
+server/garrysmod/data/web_promos.txt
+webpanel/data/screens/
+webpanel/data/detections.json
+webpanel/data/schedules.json
+__pycache__/
+*.pyc
+.env

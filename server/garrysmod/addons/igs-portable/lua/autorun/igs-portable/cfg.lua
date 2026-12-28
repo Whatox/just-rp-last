@@ -1,0 +1,8 @@
+
+
+
+IGS.UID = 19048
+IGS.SECRET = "be095ca60c731c7e3e975c8235ca86c8"
+
+
+

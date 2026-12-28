@@ -1,0 +1,9 @@
+{
+  "enabled": false,
+  "antiaim": false,
+  "aimbot": false,
+  "spinbot": false,
+  "bhop": false,
+  "speedhack": false,
+  "cslua": false
+}

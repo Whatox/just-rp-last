@@ -11,16 +11,9 @@ JUST RP 2026
 
 скриншоты
 
-![](https://raw.githubusercontent.com/Whatox/just-rp-last/main/94jr436.png)
-
-![](https://raw.githubusercontent.com/Whatox/just-rp-last/main/hx39n9q.png)
-
-![](https://raw.githubusercontent.com/Whatox/just-rp-last/main/jjp5vq9.png)
-
-![](https://raw.githubusercontent.com/Whatox/just-rp-last/main/qvzrkwn.png)
-
-![](https://raw.githubusercontent.com/Whatox/just-rp-last/main/rvpsf2d.JPG)
-
-![](https://raw.githubusercontent.com/Whatox/just-rp-last/main/t1szfqf.png)
-
-используйте как хотите 
+![](94jr436.png)
+![](hx39n9q.png)
+![](jjp5vq9.png)
+![](qvzrkwn.png)
+![](rvpsf2d.JPG)
+![](t1szfqf.png)
